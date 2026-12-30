@@ -63,7 +63,7 @@ I'm an AI & Data Science student who loves turning ideas into things that actual
 ### 📬 Connect with Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/manasa-v-0a9527289/" target="_blank">
+<a href="https://www.linkedin.com/in/manasa-v20/" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
 <a href="https://instagram.com/_maa.nu_" target="_blank">
